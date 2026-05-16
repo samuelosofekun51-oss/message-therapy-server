@@ -237,7 +237,7 @@ export default function Booking() {
 
             <p className="text-center text-xs text-muted-foreground">
               We'll confirm your appointment by email within 24 hours. For immediate assistance, call{" "}
-              <a href="tel:5551234567" className="text-primary hover:underline">(555) 123-4567</a>.
+              <a href="tel:7865041190" className="text-primary hover:underline">(786) 504-1190</a>.
             </p>
           </form>
         </section>

@@ -1,7 +1,7 @@
 export default function WhatsAppButton() {
   return (
     <a
-      href="https://wa.me/15551234567?text=Hello%2C%20I%27d%20like%20to%20book%20a%20massage%20appointment."
+      href="https://wa.me/17865041190?text=Hello%2C%20I%27d%20like%20to%20book%20a%20massage%20appointment."
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-6 right-6 z-40 flex items-center justify-center w-13 h-13 rounded-full shadow-lg bg-[#25D366] hover:bg-[#20ba5a] transition-colors"

@@ -64,7 +64,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <div className="text-xs text-muted-foreground mb-0.5">Phone</div>
-                      <a href="tel:5551234567" className="hover:text-primary transition-colors">(555) 123-4567</a>
+                      <a href="tel:7865041190" className="hover:text-primary transition-colors">(786) 504-1190</a>
                     </div>
                   </div>
                   <div className="flex items-center gap-4" data-testid="contact-email">
@@ -73,7 +73,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <div className="text-xs text-muted-foreground mb-0.5">Email</div>
-                      <a href="mailto:hello@serenitymassage.com" className="hover:text-primary transition-colors">hello@serenitymassage.com</a>
+                      <a href="mailto:serenitytouch248252@gmail.com" className="hover:text-primary transition-colors">serenitytouch248252@gmail.com</a>
                     </div>
                   </div>
                   <div className="flex items-start gap-4" data-testid="contact-address">
@@ -82,7 +82,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <div className="text-xs text-muted-foreground mb-0.5">Address</div>
-                      <div>123 Wellness Lane, Suite 4<br />San Francisco, CA 94102</div>
+                      <div>Serving clients across all 50 states</div>
                     </div>
                   </div>
                 </div>

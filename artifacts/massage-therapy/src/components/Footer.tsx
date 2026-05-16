@@ -71,15 +71,15 @@ export default function Footer() {
             <ul className="space-y-3 text-sm text-background/60">
               <li className="flex items-center gap-2">
                 <Phone className="w-4 h-4 shrink-0 text-primary" />
-                <span>(555) 123-4567</span>
+                <span>(786) 504-1190</span>
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="w-4 h-4 shrink-0 text-primary" />
-                <span>hello@serenitymassage.com</span>
+                <span>serenitytouch248252@gmail.com</span>
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 shrink-0 text-primary mt-0.5" />
-                <span>123 Wellness Lane, Suite 4<br />San Francisco, CA 94102</span>
+                <span>Serving clients across all 50 states</span>
               </li>
             </ul>
             <div className="flex items-center gap-4 mt-6">
