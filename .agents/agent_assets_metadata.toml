@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "7Llrb58en-gVho_lR7-i7"
+uri = "file://artifacts/massage-therapy/public/images/hero.png"
+type = "image"
+title = "Hero background spa interior"
+
+[[generated]]
+id = "F4q-htNYxijwaqVwaKSB_"
+uri = "file://artifacts/massage-therapy/public/images/swedish.png"
+type = "image"
+title = "Swedish massage service"
+
+[[generated]]
+id = "OwbBvtD-RBX-dEQ-JTiKK"
+uri = "file://artifacts/massage-therapy/public/images/deep-tissue.png"
+type = "image"
+title = "Deep tissue massage service"
+
+[[generated]]
+id = "xhBxxcDu-Y6UgtEA6D29f"
+uri = "file://artifacts/massage-therapy/public/images/hot-stone.png"
+type = "image"
+title = "Hot stone massage service"
+
+[[generated]]
+id = "grK6mDJSKElbJ4sgetpkc"
+uri = "file://artifacts/massage-therapy/public/images/prenatal.png"
+type = "image"
+title = "Prenatal massage service"
+
+[[generated]]
+id = "2eI9CUSO-1gZV-tx--0Ns"
+uri = "file://artifacts/massage-therapy/public/images/aromatherapy.png"
+type = "image"
+title = "Aromatherapy massage service"
+
+[[generated]]
+id = "rJ6M8E7pz77TXgtzTCR_c"
+uri = "file://artifacts/massage-therapy/public/images/about.png"
+type = "image"
+title = "About page therapist space"

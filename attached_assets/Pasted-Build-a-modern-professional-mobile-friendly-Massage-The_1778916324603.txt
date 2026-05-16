@@ -1,0 +1,192 @@
+Build a modern, professional, mobile-friendly Massage Therapy Website using React + Node.js + Express + MongoDB.
+
+The project must run locally in VS Code without errors.
+
+IMPORTANT REQUIREMENTS:
+- Clean professional UI
+- Fully responsive for mobile, tablet, and desktop
+- Modern animations and smooth scrolling
+- Dark and light mode support
+- SEO friendly
+- Fast loading speed
+- Secure admin authentication
+- Full access to source code, database, and admin dashboard
+- Use clean folder structure and readable code
+- Include comments explaining important sections
+- No placeholder broken pages
+- No fake backend
+- Everything functional
+
+TECH STACK:
+Frontend:
+- React.js with Vite
+- Tailwind CSS
+- React Router
+- Axios
+- Framer Motion for animations
+
+Backend:
+- Node.js
+- Express.js
+- MongoDB with Mongoose
+- JWT Authentication
+- bcrypt password hashing
+- dotenv
+- multer for image uploads
+
+DATABASE:
+Use MongoDB.
+
+I MUST HAVE:
+- Full database ownership and access
+- Ability to edit, delete, and add users/services from admin dashboard
+- Ability to access MongoDB connection locally
+- Environment variables setup with .env
+- Admin credentials stored securely
+- API routes fully documented
+
+FEATURES:
+1. Home Page
+- Hero section with professional massage background
+- Call-to-action buttons
+- Business introduction
+- Testimonials slider
+- Benefits section
+- Featured services
+- Booking button
+
+2. About Page
+- Therapist biography
+- Certifications
+- Experience
+- Mission statement
+
+3. Services Page
+Include:
+- Swedish Massage
+- Deep Tissue Massage
+- Hot Stone Massage
+- Prenatal Massage
+- Aromatherapy Massage
+
+Each service should have:
+- Image
+- Description
+- Duration
+- Pricing
+- Book now button
+
+4. Booking System
+- Appointment booking form
+- Select date and time
+- Customer details
+- Service selection
+- Booking saved to MongoDB
+- Admin can approve/reject bookings
+- Email confirmation system ready
+
+5. Admin Dashboard
+Protected admin login.
+
+Dashboard should allow:
+- View bookings
+- Approve or reject appointments
+- Add/edit/delete services
+- Upload service images
+- Manage testimonials
+- View contact messages
+- Dashboard statistics
+
+6. Contact Page
+- Contact form
+- Business hours
+- Phone number
+- Email
+- Google Maps embed
+- Social media links
+
+7. Testimonials
+- Customer review system
+- Star ratings
+- Admin moderation
+
+8. Gallery Page
+- Massage room photos
+- Professional image layout
+- Lightbox image preview
+
+9. Authentication
+- Secure admin login
+- JWT authentication
+- Password hashing
+- Protected admin routes
+
+10. Deployment Ready
+Prepare project for:
+- Local VS Code development
+- Replit deployment
+- Vercel frontend deployment
+- Render backend deployment
+
+IMPORTANT DEVELOPMENT REQUIREMENTS:
+- Create separate frontend and backend folders
+- Include package.json files
+- Include README.md with setup instructions
+- Include .env.example
+- Include MongoDB setup instructions
+- Include commands to run locally in VS Code
+
+RUN COMMANDS MUST WORK:
+Frontend:
+npm install
+npm run dev
+
+Backend:
+npm install
+npm run dev
+
+DO NOT leave any missing dependencies or configuration errors.
+
+CREATE THIS PROJECT STRUCTURE:
+
+/client
+/server
+
+SERVER MUST INCLUDE:
+- routes folder
+- controllers folder
+- models folder
+- middleware folder
+- config folder
+
+CLIENT MUST INCLUDE:
+- pages
+- components
+- hooks
+- services
+- context
+
+DESIGN STYLE:
+- Luxury spa aesthetic
+- Professional typography
+- Soft relaxing color palette
+- Elegant buttons and cards
+- Smooth animations
+- High-end business appearance
+
+EXTRA FEATURES:
+- WhatsApp booking button
+- Sticky navigation bar
+- Scroll-to-top button
+- Loading animations
+- Form validation
+- Toast notifications
+- Image optimization
+- Session timeout for admin
+
+FINAL REQUIREMENT:
+Generate complete working code with no syntax errors.
+Ensure the project runs correctly in VS Code locally.
+Do not skip backend functionality.
+Do not use fake sample APIs.
+Provide complete production-ready implementation.
