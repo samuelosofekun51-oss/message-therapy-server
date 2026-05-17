@@ -319,7 +319,7 @@ export default function AdminDashboard() {
                   <div className="p-6 space-y-4">{Array.from({ length: 4 }).map((_, i) => <Skeleton key={i} className="h-24" />)}</div>
                 ) : (
                   <div className="divide-y divide-border">
-                    {testimonials?.map(t => (
+                    {(Array.isArray(testimonials) ? testimonials : []).map(t => (
                       <div key={t.id} className="px-6 py-5 flex flex-col md:flex-row gap-4" data-testid={`testimonial-row-${t.id}`}>
                         <div className="flex-1 space-y-1">
                           <div className="flex items-center gap-3">

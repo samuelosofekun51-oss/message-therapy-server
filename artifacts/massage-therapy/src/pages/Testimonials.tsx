@@ -96,7 +96,7 @@ export default function Testimonials() {
             </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20" data-testid="testimonials-grid">
-              {testimonials?.map(t => (
+              {(Array.isArray(testimonials) ? testimonials : []).map(t => (
                 <div key={t.id} className="border border-border p-8 hover:border-primary/30 transition-colors" data-testid={`testimonial-card-${t.id}`}>
                   <StarRating rating={t.rating} />
                   <blockquote className="mt-4 text-muted-foreground leading-relaxed italic font-serif text-sm">

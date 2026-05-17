@@ -46,7 +46,7 @@ export default function Services() {
             </div>
           ) : (
             <div className="space-y-24">
-              {services?.filter(s => s.isActive).map((service, i) => (
+              {(Array.isArray(services) ? services : []).filter(s => s.isActive).map((service, i) => (
                 <div
                   key={service.id}
                   className={`grid grid-cols-1 lg:grid-cols-2 gap-12 items-center ${i % 2 === 1 ? "lg:grid-flow-col-dense" : ""}`}
@@ -101,7 +101,7 @@ export default function Services() {
                   </tr>
                 </thead>
                 <tbody>
-                  {services?.filter(s => s.isActive).map(s => (
+                  {(Array.isArray(services) ? services : []).filter(s => s.isActive).map(s => (
                     <tr key={s.id} className="border-b border-border/50 hover:bg-background/50 transition-colors">
                       <td className="py-4 font-serif">{s.name}</td>
                       <td className="py-4 text-center text-muted-foreground text-sm">{s.duration} min</td>

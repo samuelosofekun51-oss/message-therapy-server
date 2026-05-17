@@ -169,7 +169,7 @@ export default function Booking() {
                       <SelectValue placeholder="Choose your treatment" />
                     </SelectTrigger>
                     <SelectContent>
-                      {services?.filter(s => s.isActive).map(s => (
+                      {(Array.isArray(services) ? services : []).filter(s => s.isActive).map(s => (
                         <SelectItem key={s.id} value={String(s.id)} data-testid={`option-service-${s.id}`}>
                           {s.name} — {s.duration} min / ${Number(s.price).toFixed(0)}
                         </SelectItem>

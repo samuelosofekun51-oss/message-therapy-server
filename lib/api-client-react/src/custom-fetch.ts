@@ -15,8 +15,7 @@ const DEFAULT_JSON_ACCEPT = "application/json, application/problem+json";
 // Module-level configuration
 // ---------------------------------------------------------------------------
 
-let _baseUrl: string | null = null;
-let _authTokenGetter: AuthTokenGetter | null = null;
+let _baseUrl: string | null = "https://message-therapy-server-production.up.railway.app";
 
 /**
  * Set a base URL that is prepended to every relative request URL

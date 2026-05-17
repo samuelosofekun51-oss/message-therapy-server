@@ -41,9 +41,8 @@ export default function Home() {
     const t = setInterval(() => setTestimonialIdx(i => (i + 1) % testimonials.length), 5000);
     return () => clearInterval(t);
   }, [testimonials]);
-
-  const featuredServices = services?.filter(s => s.isActive).slice(0, 3) ?? [];
-  const approvedTestimonials = testimonials ?? [];
+  const featuredServices = Array.isArray(services) ? services.filter((s: any) => s.isActive).slice(0, 3) : [];
+  const approvedTestimonials = Array.isArray(testimonials) ? testimonials : [];
   const currentTestimonial = approvedTestimonials[testimonialIdx];
 
   return (

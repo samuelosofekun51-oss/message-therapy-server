@@ -60,7 +60,7 @@ export default function Gallery() {
             </div>
           ) : (
             <div className="columns-1 md:columns-2 lg:columns-3 gap-4 space-y-4" data-testid="gallery-grid">
-              {images.map((img, i) => (
+              {(Array.isArray(images) ? images : []).map((img, i) => (
                 <div
                   key={img.id}
                   className="break-inside-avoid cursor-pointer group relative overflow-hidden"
